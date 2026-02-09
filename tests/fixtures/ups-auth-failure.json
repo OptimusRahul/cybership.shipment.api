@@ -1,0 +1,10 @@
+{
+  "response": {
+    "errors": [
+      {
+        "code": "401001",
+        "message": "Invalid client credentials"
+      }
+    ]
+  }
+}

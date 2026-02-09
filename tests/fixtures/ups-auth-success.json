@@ -1,0 +1,7 @@
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.test.token",
+  "token_type": "Bearer",
+  "expires_in": 3600,
+  "issued_at": "1234567890",
+  "status": "approved"
+}
